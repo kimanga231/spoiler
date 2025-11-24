@@ -1,0 +1,36 @@
+> smart-wifi-attendance-backend@1.0.0 dev
+> nodemon server.js
+
+[nodemon] 3.1.10
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,cjs,json
+[nodemon] starting `node server.js`
+Server running in production mode on port 5000
+MongoDB Connected: ac-qvoeueu-shard-00-00.wsk5pdd.mongodb.net
+Login attempt for: shikohope021@gmail.com
+User found - isActive: true isEmailVerified: true
+Password valid: true
+::1 - - [24/Nov/2025:14:24:17 +0000] "POST /api/auth/login HTTP/1.1" 200 929 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+::1 - - [24/Nov/2025:14:24:18 +0000] "GET /api/sessions HTTP/1.1" 200 2068 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+::1 - - [24/Nov/2025:14:24:18 +0000] "GET /api/attendance/my HTTP/1.1" 200 1300 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+::1 - - [24/Nov/2025:14:24:19 +0000] "GET /api/sessions HTTP/1.1" 304 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+::1 - - [24/Nov/2025:14:24:20 +0000] "GET /api/attendance/my HTTP/1.1" 304 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+Loading FaceAPI models...
+
+============================
+Hi there 👋. Looks like you are running TensorFlow.js in Node.js. To speed things up dramatically, install our node backend, which binds to TensorFlow C++, by running npm i @tensorflow/tfjs-node, or npm i @tensorflow/tfjs-node-gpu if you have CUDA. Then call require('@tensorflow/tfjs-node'); (-gpu suffix for CUDA) at the start of your program. Visit https://github.com/tensorflow/tfjs-node for more details.
+============================
+FaceAPI models loaded successfully
+[FaceAPI] Comparing:
+Source: C:\Users\Administrator\Desktop\project\backend\public\uploads\profiles\profilePicture-1763993312404-287349694.jpg
+Target: C:\Users\Administrator\Desktop\project\backend\public\uploads\attendance\attendance-1763994280271-744360978.jpg
+[FaceAPI] Loading images into memory...
+[FaceAPI] Images loaded. Starting face detection...
+[FaceAPI] Detecting face in source image...
+[FaceAPI] Source detection result: Face found
+[FaceAPI] Detecting face in target image...
+[FaceAPI] Target detection result: No face
+[FaceAPI] No face detected in target (selfie) image
+::1 - - [24/Nov/2025:14:24:51 +0000] "POST /api/attendance/6924629025c0ef9f983c6542 HTTP/1.1" 403 103 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+when i try toverify my face it says that
